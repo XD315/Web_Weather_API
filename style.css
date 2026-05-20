@@ -1,0 +1,186 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #eef2f3;
+    color: #333;
+}
+
+.app-container {
+    max-width: 1300px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    border-radius: 12px;
+}
+
+header h2 {
+    margin-top: 0;
+    color: #2c3e50;
+    text-align: center;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 10px;
+}
+
+/* Giao diện thanh tìm kiếm */
+.search-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin: 20px 0;
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.search-box label {
+    font-weight: bold;
+    font-size: 16px;
+    color: #34495e;
+}
+
+#searchInput {
+    padding: 10px 15px;
+    width: 350px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+#searchInput:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+}
+
+#searchBtn {
+    padding: 10px 25px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#searchBtn:hover {
+    background-color: #2980b9;
+}
+
+/* Bố cục nội dung chính */
+.main-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+@media (max-width: 900px) {
+    .main-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+#map {
+    height: 550px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    z-index: 1;
+}
+
+/* Khung hiển thị thông tin thời tiết */
+.weather-panel {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.02);
+    overflow-y: auto;
+    height: 510px;
+}
+
+.placeholder-text {
+    text-align: center;
+    color: #7f8c8d;
+    margin-top: 150px;
+    font-style: italic;
+    line-height: 1.6;
+}
+
+/* Định dạng cấu trúc dữ liệu thời tiết xuất ra */
+.location-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #e67e22;
+}
+
+.weather-details {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px 0;
+}
+
+.weather-details li {
+    padding: 8px 0;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 15px;
+}
+
+.weather-details strong {
+    color: #34495e;
+}
+
+.forecast-title {
+    font-size: 16px;
+    font-weight: bold;
+    color: #2c3e50;
+    margin: 15px 0 10px 0;
+}
+
+.forecast-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.forecast-card {
+    background-color: #f8fafc;
+    border-left: 4px solid #3498db;
+    padding: 12px;
+    border-radius: 0 6px 6px 0;
+    font-size: 14px;
+    display: flex;
+    flex-direction: column; /* Chuyển thành dạng xếp dọc */
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.forecast-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    border-bottom: 1px dashed #cbd5e1;
+    padding-bottom: 5px;
+}
+
+.forecast-body div {
+    padding: 3px 0;
+    color: #34495e;
+}
+
+.small-icon {
+    width: 40px;
+    height: 40px;
+    background-color: #e2e8f0;
+    border-radius: 50%;
+}
